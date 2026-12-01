@@ -1,0 +1,20 @@
+customer_id,customer_name,email,age,city,signup_date,monthly_spend,plan,status
+C001,Asha Kumar,asha@email.com,24.0,Chennai,2026-01-05,2500.0,Premium,Active
+C002,Rahul S,rahul@email.com,29.5,Coimbatore,2026-01-07,1800.0,Basic,Active
+C003,Meena R,meena@email.com,31.0,Madurai,2026-01-07,1900.0,Standard,Inactive
+C004,Arun P,arun@email.com,28.0,Chennai,2026-01-10,2200.0,Premium,Active
+C005,Divya K,divya@email.com,35.0,Coimbatore,2026-01-12,3200.0,Premium,Active
+C006,Vijay M,vijay@email.com,22.0,Madurai,2026-01-12,900.0,Basic,Inactive
+C007,Nisha T,nisha@email.com,29.5,Salem,2026-01-15,1500.0,Standard,Active
+C008,Karthik V,karthik@email.com,41.0,Chennai,2026-01-16,1900.0,Premium,Active
+C009,Priya D,priya@email.com,29.0,Coimbatore,2026-01-18,2100.0,Standard,Active
+C010,Sanjay R,sanjay@email.com,33.0,Salem,2026-01-20,1700.0,Basic,Inactive
+C011,Lakshmi A,lakshmi@email.com,27.0,Madurai,2026-01-21,1900.0,Standard,Active
+C012,Ravi N,ravi@email.com,30.0,Chennai,2026-01-22,2600.0,Premium,Active
+C013,Anu S,anu@email.com,26.0,Coimbatore,2026-01-24,1200.0,Basic,Inactive
+C014,Gokul P,gokul@email.com,38.0,Salem,2026-01-25,2800.0,Premium,Active
+C015,Sara J,sara@email.com,25.0,Madurai,2026-01-27,1600.0,Standard,Active
+C016,Manoj K,manoj@email.com,32.0,Chennai,2026-01-28,2300.0,Premium,Active
+C017,Isha R,isha@email.com,29.5,Coimbatore,2026-01-29,1400.0,Basic,Inactive
+C018,Naveen S,naveen@email.com,45.0,Salem,2026-01-30,3500.0,Premium,Active
+C019,Pooja M,pooja@email.com,23.0,Madurai,2026-02-01,1100.0,Basic,Active
